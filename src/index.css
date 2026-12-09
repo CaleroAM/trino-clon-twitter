@@ -1,0 +1,46 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #15202b; color: #e7e9ea; }
+.layout { display: flex; max-width: 900px; margin: 0 auto; min-height: 100vh; }
+aside { width: 200px; padding: 20px 12px; display: flex; flex-direction: column; gap: 6px; border-right: 1px solid #38444d; position: sticky; top: 0; height: 100vh; }
+.logo { font-size: 24px; font-weight: 800; margin-bottom: 14px; padding-left: 10px; }
+aside a { color: #e7e9ea; text-decoration: none; padding: 10px; border-radius: 30px; font-size: 17px; }
+aside a:hover { background: #273340; }
+aside a.active { font-weight: 700; }
+.sesion { margin-top: auto; display: flex; flex-direction: column; gap: 6px; padding: 10px; color: #8b98a5; }
+main { flex: 1; border-right: 1px solid #38444d; padding: 0 0 30px; min-width: 0; }
+main h1 { font-size: 20px; padding: 14px 16px; margin: 0; border-bottom: 1px solid #38444d; }
+button { padding: 8px 18px; border: none; border-radius: 30px; background: #1d9bf0; color: #fff; font-weight: 700; cursor: pointer; }
+button:disabled { opacity: .5; cursor: not-allowed; }
+button.secundario { background: transparent; border: 1px solid #536471; color: #e7e9ea; }
+.nuevo-tweet { padding: 14px 16px; border-bottom: 1px solid #38444d; }
+.nuevo-tweet textarea { width: 100%; min-height: 70px; background: transparent; border: none; color: inherit; font-size: 18px; resize: vertical; font-family: inherit; outline: none; }
+.nuevo-tweet div { display: flex; justify-content: flex-end; align-items: center; gap: 12px; color: #8b98a5; }
+.excedido { color: #f4212e; }
+.aviso { padding: 14px 16px; border-bottom: 1px solid #38444d; color: #8b98a5; }
+.aviso a, .login a { color: #1d9bf0; }
+.tweet { display: flex; gap: 12px; padding: 14px 16px; border-bottom: 1px solid #38444d; }
+.avatar { width: 44px; height: 44px; flex-shrink: 0; border-radius: 50%; background: #1d9bf0; display: grid; place-items: center; font-weight: 700; font-size: 18px; }
+.avatar.grande { width: 80px; height: 80px; font-size: 34px; }
+.tweet header span { color: #8b98a5; font-size: 14px; }
+.tweet p { margin: 4px 0 8px; white-space: pre-wrap; word-break: break-word; }
+.tweet footer { display: flex; gap: 12px; }
+.like, .borrar { background: none; color: #8b98a5; padding: 4px 8px; font-weight: 400; }
+.like.activo { color: #f91880; }
+.borrar:hover { color: #f4212e; }
+.login { display: flex; flex-direction: column; gap: 12px; padding: 0 16px; max-width: 380px; }
+.login h1 { border: none; padding: 20px 0 0; }
+.login .aviso { padding: 0; border: none; color: #ffd400; }
+.login input { padding: 12px; border-radius: 6px; border: 1px solid #38444d; background: transparent; color: inherit; font-size: 16px; }
+.error { color: #f4212e; margin: 0; }
+.pista { color: #8b98a5; font-size: 14px; }
+.perfil { display: flex; align-items: center; gap: 16px; padding: 20px 16px; border-bottom: 1px solid #38444d; flex-wrap: wrap; }
+.perfil h1 { border: none; padding: 0; }
+.perfil p { margin: 2px 0; color: #8b98a5; }
+.perfil button { margin-left: auto; }
+main h3 { padding: 0 16px; }
+.vacio { padding: 0 16px; color: #8b98a5; }
+@media (max-width: 600px) {
+  .layout { flex-direction: column; }
+  aside { width: 100%; height: auto; position: static; flex-direction: row; flex-wrap: wrap; align-items: center; border-right: none; border-bottom: 1px solid #38444d; }
+  .sesion { margin: 0 0 0 auto; flex-direction: row; align-items: center; }
+}
